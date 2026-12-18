@@ -1,0 +1,34 @@
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 45%;
+  box-sizing: border-box;
+  padding: 0 10px;
+  gap: 5px;
+  min-width: 0;
+}
+
+.inputGroup input {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  border: 2px solid #eaeaea;
+  border-radius: 10px;
+  color: #304ffe;
+  font-size: 1rem;
+}
+
+.error {
+  color: #ef4444;
+  font-size: 0.8rem;
+  margin: 0;
+  padding-left: 5px;
+}
+
+@media (max-width: 500px) {
+  .inputGroup {
+    flex-basis: 90%;
+  }
+}
